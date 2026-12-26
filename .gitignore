@@ -1,0 +1,43 @@
+# Este repositório é só a vitrine da Ilha: README, imagens, licença e novidades.
+# O instalador vai em Releases (nunca no repositório). O código-fonte NUNCA entra aqui.
+
+# código-fonte e projeto
+src/
+tools/
+build/
+scripts/
+node_modules/
+dist/
+*.js
+*.mjs
+*.cjs
+*.ts
+*.py
+*.cpp
+*.h
+*.ps1
+*.nsi
+package.json
+package-lock.json
+
+# segredos
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*token*
+*secret*
+credentials*
+
+# binários (sobem em Releases, não no git)
+*.exe
+*.zip
+*.asar
+*.7z
+
+# sistema
+Thumbs.db
+desktop.ini
+.DS_Store

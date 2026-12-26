@@ -1,0 +1,30 @@
+name: Reportar um problema
+description: Algo não funcionou como deveria
+labels: ["problema"]
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da Ilha
+      description: Aparece em Configurações, embaixo do menu à esquerda.
+      placeholder: "2.20.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10"]
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu?
+      description: Conte o que você fez e o que apareceu. Prints ajudam muito.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava que acontecesse?

@@ -1,0 +1,11 @@
+name: Sugerir uma ideia
+description: Algo que deixaria a Ilha melhor
+labels: ["ideia"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+      description: O que você gostaria que a Ilha fizesse e em qual momento do seu dia isso ajudaria.
+    validations:
+      required: true
