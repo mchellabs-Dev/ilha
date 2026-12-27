@@ -2,6 +2,12 @@
 
 O que mudou em cada versão da Ilha. A versão mais nova fica no topo.
 
+## 2.21.0 · 27/12/2026
+
+- **Reações novas no clique:** Clique no personagem: ele dá tchau, pisca, ri, pega fogo, faz festa e mais. São 11 reações, e uma só repete depois de passar por todas. Com 5 cliques rápidos ele fica tonto. Vale para os estilos Fúria, Neon, Arcade, Solar, Aurora e Grafite. Os outros personagens têm 6 reações.
+- **Sem personagem branco:** O Fúria e os outros estilos não aparecem mais numa versão esbranquiçada quando ficam bravos, tontos ou de óculos.
+- **Avisos sem quadrado branco:** O aviso de descansar os olhos voltou a mostrar o ícone certo.
+
 ## 2.20.1 · 27/12/2026
 
 - **Aviso certo do Antigravity:** A Ilha só avisa que o Antigravity terminou quando chega a resposta final. Antes ela avisava em qualquer pausa mais longa, como durante um comando demorado.
