@@ -2,6 +2,10 @@
 
 O que mudou em cada versão da Ilha. A versão mais nova fica no topo.
 
+## 2.20.1 · 27/12/2026
+
+- **Aviso certo do Antigravity:** A Ilha só avisa que o Antigravity terminou quando chega a resposta final. Antes ela avisava em qualquer pausa mais longa, como durante um comando demorado.
+
 ## 2.20.0 · 26/12/2026
 
 - **Atualizações pelo GitHub:** A Ilha agora procura versões novas na página oficial do GitHub e avisa quando sai uma. É só clicar para instalar.
