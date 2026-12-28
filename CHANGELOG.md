@@ -2,6 +2,10 @@
 
 O que mudou em cada versão da Ilha. A versão mais nova fica no topo.
 
+## 2.21.1 · 28/12/2026
+
+- **A ilha volta a recolher sozinha:** Trocar de aba com as novidades ou um aviso na tela podia deixar a ilha presa aberta, e ela só fechava no X. Agora ela recolhe quando você tira o mouse.
+
 ## 2.21.0 · 27/12/2026
 
 - **Reações novas no clique:** Clique no personagem: ele dá tchau, pisca, ri, pega fogo, faz festa e mais. São 11 reações, e uma só repete depois de passar por todas. Com 5 cliques rápidos ele fica tonto. Vale para os estilos Fúria, Neon, Arcade, Solar, Aurora e Grafite. Os outros personagens têm 6 reações.
